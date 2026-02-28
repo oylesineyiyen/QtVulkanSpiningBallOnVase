@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/models">
+    <file alias="models/colored_cube.obj">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/models/colored_cube.obj</file>
+    <file alias="models/cube.obj">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/models/cube.obj</file>
+    <file alias="models/flat_vase.obj">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/models/flat_vase.obj</file>
+    <file alias="models/quad.obj">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/models/quad.obj</file>
+    <file alias="models/smooth_vase.obj">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/models/smooth_vase.obj</file>
+  </qresource>
+</RCC>
+

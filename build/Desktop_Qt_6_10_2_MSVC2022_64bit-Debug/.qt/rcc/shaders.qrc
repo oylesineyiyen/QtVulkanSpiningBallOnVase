@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/shaders">
+    <file alias="shaders/simple_shader.vert.spv">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/shaders/simple_shader.vert.spv</file>
+    <file alias="shaders/simple_shader.frag.spv">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/shaders/simple_shader.frag.spv</file>
+    <file alias="shaders/point_light.vert.spv">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/shaders/point_light.vert.spv</file>
+    <file alias="shaders/point_light.frag.spv">C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/shaders/point_light.frag.spv</file>
+  </qresource>
+</RCC>
+

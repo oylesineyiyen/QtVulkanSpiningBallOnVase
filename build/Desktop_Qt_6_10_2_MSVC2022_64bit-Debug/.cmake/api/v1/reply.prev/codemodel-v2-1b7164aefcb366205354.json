@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-69c65e1037ae99bd9fc1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LveQtSunum",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "LveQtSunum::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LveQtSunum-Debug-e5050341ef454d545b2f.json",
+					"name" : "LveQtSunum",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LveQtSunum_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LveQtSunum_autogen-Debug-469db9ad25fd14101465.json",
+					"name" : "LveQtSunum_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LveQtSunum_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LveQtSunum_autogen_timestamp_deps-Debug-094428781f582e3904fa.json",
+					"name" : "LveQtSunum_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug",
+		"source" : "C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

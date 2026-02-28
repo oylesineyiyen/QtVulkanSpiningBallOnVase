@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/CMakeFiles/LveQtSunum.dir/embed.manifest"

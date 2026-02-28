@@ -1,0 +1,8 @@
+include("C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/.qt/QtDeploySupport.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/hellovulkantriangle-plugins.cmake" OPTIONAL)
+set(__QT_DEPLOY_I18N_CATALOGS "qtbase")
+
+qt6_deploy_runtime_dependencies(
+    EXECUTABLE "C:/Qt/Examples/Qt-6.10.2/vulkan/hellovulkantriangle/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/hellovulkantriangle.exe"
+    GENERATE_QT_CONF
+)
